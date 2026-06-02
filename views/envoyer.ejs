@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="/style.css">
+<%- include('layouts/navigation') %>
+<h2>Envoyer des Stocks</h2>
+<% if (erreur) { %>
+  <div class="erreur"><%= erreur %></div><% } %>
+<% if (succes) { %>
+  <div class="succes"><%= succes %></div><% } %>
+
+<form action="/produits/envoyer" method="POST">
+    <label>
+        Code du Produit : <input type="text" name="code" required>
+    </label>
+    <label>
+        Quantité à Envoyer : <input type="number" name="quantite" min="1" required>
+    </label>
+    <button type="submit">Envoyer</button>
+</form>

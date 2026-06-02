@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="/style.css">
+<%- include('layouts/navigation') %>
+
+<h2>Créer un Produit</h2>
+<% if (erreurs.length > 0) { %>
+  <div class="erreur">
+    <% erreurs.forEach(e => { %><p><%= e %></p><% }) %>
+  </div>
+<% } %>
+<form action="/produits/creer" method="POST" enctype="multipart/form-data">
+  <label>Code : <input type="text" name="code" value="<%= valeurs.code || '' %>"></label>
+  <label>Nom : <input type="text" name="nom" value="<%= valeurs.nom || '' %>"></label>
+  <label>Prix unitaire : <input type="number" name="prix" step="0.01" value="<%= valeurs.prix || '' %>"></label>
+  <label>Quantité : <input type="number" name="quantite" value="<%= valeurs.quantite || '' %>"></label>
+  <label>Image : <input type="file" name="image" accept="image/*"></label>
+  <button type="submit">Créer</button>
+</form>

@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="/style.css">
+<%- include('layouts/navigation') %>
+
+<h2>Retirer un Produit</h2>
+<% if (erreur) { %><div class="erreur"><%= erreur %></div><% } %>
+<% if (succes) { %><div class="succes"><%= succes %></div><% } %>
+<form action="/produits/retirer" method="POST">
+  <label>Code du produit : <input type="text" name="code"></label>
+  <button type="submit" class="danger">Retirer</button>
+</form>

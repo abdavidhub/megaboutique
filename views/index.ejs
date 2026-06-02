@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MégaBoutique</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <%- include('layouts/navigation') %>
+    <h2>Système de Gestion d'Inventaire</h2>
+    <p>Bienvenue sur le système de gestion d'inventaire de la méga-boutique !</p>
+
+    <div class="home">
+        <span>Nombre de produits actuellement en stock</span>
+        <h3><strong><%= nombreProduits %></h3></strong>
+    </div>
+</body>
+</html>
